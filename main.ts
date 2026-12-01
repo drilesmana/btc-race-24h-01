@@ -32,6 +32,9 @@
 //   v2 with $100 chunks: new dev +$17.23/200 trades/DD 1.66%.
 //   this bot: new dev +$37.52/126 trades/DD 1.1%; old dev +$23.74/105/DD 2.2%.
 //   Grade-local is the authority; the replay only ranks variants.
+//   Verified by grade-local on commit 38e78a1: net PnL +$37.524795, 126
+//   trades, win rate 85.7%, max drawdown 1.069%, fees $5.62, net PnL at
+//   2x fees +$31.90, L1 regrade reproduced byte for byte.
 
 import { runBars, type BarsState, type BuyInput, type OrderInput, type SellInput } from './vendor/makefun-bars.ts';
 
